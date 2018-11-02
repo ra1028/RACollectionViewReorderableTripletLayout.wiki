@@ -1,2 +1,1 @@
-楼主你好：
-    我在使用您的https://github.com/ra1028/RACollectionViewReorderableTripletLayout，发现不支持现在的iOS12，能更新一下代码吗，具体问题见附件。![](file:///Users/fengpan/Library/Containers/com.tencent.qq/Data/Library/Application%20Support/QQ/Users/574993357/QQ/Temp.db/AD75571F-5C67-497C-9BBA-7511AA2D6F31.png)
+Home
